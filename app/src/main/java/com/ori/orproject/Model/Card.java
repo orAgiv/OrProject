@@ -56,6 +56,7 @@ public class Card {
         return (int) Math.round(baseAttack * (1 + (level - 1) * 0.15));
     }
 
+
     // --- סנכרון מול נתוני המשתמש (User) ---
 
     public void syncWithUser(User user) {
