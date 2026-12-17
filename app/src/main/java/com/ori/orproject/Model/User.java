@@ -170,7 +170,7 @@ public class User {
         return email;
     }
 
-    public int getPassword() {
+    public String getPassword() {
         return password;
     }
 
@@ -203,7 +203,7 @@ public class User {
         this.email = email;
     }
 
-    public void setPassword(int password) {
+    public void setPassword(String password) {
         this.password = password;
     }
 
