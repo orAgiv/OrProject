@@ -7,7 +7,7 @@
     android:layout_height="match_parent"
     android:background="@drawable/backgrondforregister"
     android:foregroundTint="#E90E0E"
-    tools:context=".Register">
+    tools:context=".screens.Register">
 
     <Button
         android:id="@+id/btn_confirm"

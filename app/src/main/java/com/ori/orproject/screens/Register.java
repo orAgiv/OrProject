@@ -1,4 +1,4 @@
-package com.ori.orproject;
+package com.ori.orproject.screens;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -14,6 +14,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.ori.orproject.Model.User;
+import com.ori.orproject.R;
 
 public class Register extends AppCompatActivity implements View.OnClickListener {
 
@@ -88,7 +89,7 @@ public class Register extends AppCompatActivity implements View.OnClickListener 
         if(isValidUser){
             String password = pass;
             user1=new User("...................................................................................",username,email,password);
-            Intent intent1 = new Intent(this,MainActivity.class);
+            Intent intent1 = new Intent(this, MainActivity.class);
             intent1.putExtra("user",user1.toString());
             startActivity(intent1);
         }

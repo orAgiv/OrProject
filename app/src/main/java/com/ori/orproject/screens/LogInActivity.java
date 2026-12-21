@@ -1,4 +1,4 @@
-package com.ori.orproject;
+package com.ori.orproject.screens;
 
 import android.os.Bundle;
 import android.view.View;
@@ -11,7 +11,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import com.ori.orproject.Model.User;
+import com.ori.orproject.R;
 
 public class LogInActivity extends AppCompatActivity implements View.OnClickListener {
     EditText et_username,et_email,et_pass;

@@ -5,6 +5,7 @@ public class Unit {
     private String name;
     private int spriteResId;
     private boolean isEnemy;
+    private int unitIndex;
 
     // סטטיסטיקות קרב
     private int currentHp;
@@ -30,6 +31,7 @@ public class Unit {
         this.attackRange = (float) card.getAttackRange();
         this.isRanged = card.isRanged();
         this.attackCooldown = (float) card.getAttackCooldown();
+        this.unitIndex = card.getUnitIndex();
 
         this.x = x;
         this.y = y;
@@ -142,5 +144,8 @@ public class Unit {
 
     public float getRedFlashTimer() {
         return redFlashTimer;
+    }
+    public int getUnitIndex() {
+        return unitIndex;
     }
 }
