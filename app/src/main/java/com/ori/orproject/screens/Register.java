@@ -94,6 +94,8 @@ public class Register extends AppCompatActivity implements View.OnClickListener 
             startActivity(intent1);
         }
 
+
+
     }
 
 }
