@@ -24,7 +24,7 @@
             android:name=".screens.LogInActivity"
             android:exported="false" />
         <activity
-            android:name=".screens.Register"
+            android:name=".screens.RegisterActivity"
             android:exported="false" />
         <activity
             android:name=".screens.MainActivity"

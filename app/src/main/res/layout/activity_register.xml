@@ -7,13 +7,13 @@
     android:layout_height="match_parent"
     android:background="@drawable/backgrondforregister"
     android:foregroundTint="#E90E0E"
-    tools:context=".screens.Register">
+    tools:context=".screens.RegisterActivity">
 
     <Button
         android:id="@+id/btn_confirm"
         android:layout_width="225dp"
         android:layout_height="93dp"
-        android:layout_marginBottom="92dp"
+        android:layout_marginBottom="88dp"
         android:background="#E20909"
 
         android:drawableTint="#E01F1F"
